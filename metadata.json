@@ -1,0 +1,6 @@
+{
+  "name": "Operasi Hitung Bilangan Bulat",
+  "description": "Media pembelajaran matematika interaktif berbasis STEM dengan video animasi dan gamifikasi untuk materi Operasi Hitung Bilangan Bulat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
